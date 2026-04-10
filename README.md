@@ -81,14 +81,14 @@ mkdir -p ~/.claude/commands
 
 # Naval
 curl -o ~/.claude/commands/naval.md \
-  https://raw.githubusercontent.com/YOUR_USERNAME/claude-skills/main/commands/naval.md
+  https://raw.githubusercontent.com/subunit27/claude-skills/main/commands/naval.md
 ```
 
 ### Install all skills
 
 ```bash
 mkdir -p ~/.claude/commands
-curl -s https://api.github.com/repos/YOUR_USERNAME/claude-skills/contents/commands \
+curl -s https://api.github.com/repos/subunit27/claude-skills/contents/commands \
   | grep '"download_url"' \
   | cut -d '"' -f 4 \
   | xargs -I{} sh -c 'curl -sL "$1" -o ~/.claude/commands/$(basename "$1")' _ {}

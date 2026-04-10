@@ -339,7 +339,7 @@ This is a [Claude Code](https://claude.ai/code) custom command. To install:
 
 ```bash
 mkdir -p ~/.claude/commands
-curl -o ~/.claude/commands/naval.md https://raw.githubusercontent.com/YOUR_USERNAME/claude-skills/main/commands/naval.md
+curl -o ~/.claude/commands/naval.md https://raw.githubusercontent.com/subunit27/claude-skills/main/commands/naval.md
 ```
 
 Or manually copy `naval.md` into `~/.claude/commands/`, then use `/naval [your situation]` in any Claude Code session.
